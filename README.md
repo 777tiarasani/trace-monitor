@@ -1,6 +1,7 @@
 # trace-monitor
 A simple Python tool to simulate traceroute results and evaluate network performance through average hop time, packet loss, and connection status.
 devasc@labvm:~/projects/trace-monitor$ ./trace_monitor.py
+Example Output:
 
 === Tracing route to www.netacad.com ===
 
